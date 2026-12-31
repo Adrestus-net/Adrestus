@@ -12,7 +12,7 @@
   Java implementation of Adrestus Protocol
 </h2>
 </div>
-<h4 align="center">Let’s Take Money Into The 21st Century with <a href="https://www.adrestus.net/">Adrestus</a>.</h4>
+<h4 align="center">Let’s Take Money Into The 21st Century with Adrestus.</h4>
 
 <div align="center">
 
@@ -356,7 +356,6 @@ your efforts much lighter as well as our review and merge procedures quick and s
 
 # Resources
 
-* [Website](https://www.adrestus.net/) java-Asrestus official website.
 * [Documentation](https://www.sciencedirect.com/science/article/pii/S2096720922000343) Adrestus official technical
   documentation website.
 
